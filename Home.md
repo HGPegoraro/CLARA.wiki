@@ -1,1 +1,1 @@
-Welcome to the CLARA wiki!
+Aqui você encontra todos os dados pertinentes as funções dentro de cada Aba definida dentro do aplicativo.
