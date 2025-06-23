@@ -44,6 +44,10 @@
 
 - `Arraste os grupos para definir a ordem no gráfico`: Permite que o usuário defina a ordem na qual os dados serão apresentados no gráfico.
 
+- `Método de Análise Estatística`: Permite escolher entre uma análise de `ANOVA de Duas Vias`, `ANOVA de Uma Via` e `Kruskal-Wallis`
+
+- `Estilo de Significância`: Demonstração visual da significância entre `letras de Tukey` e `Asteriscos`
+
 > [!NOTE]
 > O `Diagnóstico de Normalidade` é uma função opcional que mostra se os grupos definidos em qualquer dia específico estão dentro da normalidade.
 
