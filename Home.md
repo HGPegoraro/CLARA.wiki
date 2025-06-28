@@ -1,7 +1,7 @@
-Aqui você encontra todos os dados pertinentes as funções dentro de cada Aba definida dentro do aplicativo.
+Here you can find all the relevant data for the functions within each tab defined within the app.
 
-### Lista de Items Gerais
+### List of General Items
 
-- `Selecionar Formato do Arquivo Excel`: Permite selecionar entre três métodos de leitura de placa, que deve ser escolhida pelo usuário de acordo com qual aparelho foi efetuado a obtenção dos dados da placa.
+- Select Excel File Format: Allows you to select among three methods of reading the license plate, which the user must choose according to which device was used to obtain the license plate data.
 
-- `Resposta Humoral / BCA`: Seleção entre as análises de `Resposta Humoral` e `BCA`.
+- `Humoral Response/BCA`: Select between `Humoral Response` and `BCA` analyses.
