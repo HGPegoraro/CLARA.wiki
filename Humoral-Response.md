@@ -11,16 +11,16 @@
 - `Select the Day for Assignment`: Selects the day corresponding to each group selected on the plate.
 
 > [!NOTE]
-> Assign the days as "Day X" so that it appears correctly on the graph 
+> Assign the days as `Day X` so that it appears correctly on the graph 
 
-- "Update Days List": Updates the days that can be selected if the user changes these values in the previous assignment.
+- `Update Days List`: Updates the days that can be selected if the user changes these values in the previous assignment.
 
 - `Test Name`: Allows the user to select more than one plate that may contain equal groups, but do not belong to the same test (e.g., IgG1 and IgG2a).
 
 - `Group`: Defines the name of the selected group on the plate, which is added to the plate after selecting `Add Group`.
 
 > [!NOTE]
-> The "Groups" and "Days" are also listed in each selected well and can be found just below the table for easy identification.
+> The `Groups` and `Days` are also listed in each selected well and can be found just below the table for easy identification.
 
 - `Set Blank`: Sets the selected wells as Blank.
 
@@ -46,7 +46,7 @@
 
 - `Method of Statistical Analysis`: Allows the user to choose between a `Two-Way ANOVA`, `One-Way ANOVA`, and `Kruskal-Wallis` analysis
 
-- `Style of Significance`: Visual demonstration of significance between "Letters" or "Asterisks"
+- `Style of Significance`: Visual demonstration of significance between `Letters` or `Asterisks`
 
 > [!NOTE]
 > The `Normality Diagnosis` is an optional function that shows whether the groups defined on any specific day are within normality, which are downloaded into a folder named `normality_diagnosis`.
