@@ -1,54 +1,54 @@
-- `Importar Excel`: Selecione as placas para serem analizadas, após isso os dados serão espelhados em uma placa contendo a identificação dos poços e suas concentrações.
+- `Import Excel`: Select the plates to be analyzed, after which the data will be mirrored on a plate containing the identification of the wells and their concentrations.
 
-- `Placa de 96 poços`: Interface que permite usuario fazer seleção de poços.
+- `96-well plate`: Interface that allows the user to select wells.
 
-- `Selecionar Placa`: Seleção entre as placas importadas pelo usuário.
+- `Select Plate`: Select between the plate imported by the user.
 
-- `Modo de Réplica`: Seleção de quantas replicatas foram estabelecidas pelo usuário.
+- `Replica Mode`: Selection of how many replicates were established by the user.
 
-- `Configurações dos Dias`: Permite que o usuário defina o número de dias usados no experimento.
+- `Days Configuration`: Allows the user to define the number of days used in the experiment.
 
-- `Selecione o Dia para Atribuição`: Seleciona o dia correspondente a cada grupo selecionado na placa.
-
-> [!Tip]
-> Atribua os dias como `Dia X` para que apareça corretamente no grafico 
-
-- `Atualizar Lista de Dias`: Atualiza os dias que podem ser selecionados caso o usuario altere esses valores na atribuição anterior.
-
-- `Nome do Teste`: Permite com que o usuário faça a seleção de mais de uma placa que possa conter grupos iguais, mas não pertencem ao mesmo teste (Ex.: IgG1 e IgG2a).
-
-- `Grupo`: Define o nome do grupo selecionado na placa, que é adicionado a placa após selecionar `Adicionar Grupo`.
+- `Select the Day for Assignment`: Selects the day corresponding to each group selected on the plate.
 
 > [!NOTE]
-> Os `Grupos` e os `Dias` também apareceram listados em cada poço selecionado e logo abaixo da tabela para facilitar identificação.
+> Assign the days as "Day X" so that it appears correctly on the graph 
 
-- `Marcar como Branco`: Define os poços selecionados como Branco.
+- "Update Days List": Updates the days that can be selected if the user changes these values in the previous assignment.
 
-- `Remover do Grupo Selecionado`: Retira o grupo selecionado na placa da fórmula que realiza a montagem do gráfico.
+- `Test Name`: Allows the user to select more than one plate that may contain equal groups, but do not belong to the same test (e.g., IgG1 and IgG2a).
 
-- `Salvar Projeto`: Salvar atribuições efetuadas até aquele momento, permitindo resumir o trabalho com `Carregar Projeto Salvo`.
-
-- `Gráfico Dinâmico`: Gráfico que atualiza em tempo real a seleção de `Filtrar por Tipo de Teste`, `Selecionar Grupos para Gráfico` e `Arraste os grupos para definir a ordem no gráfico`, ao lado há a alternativa `Escala`, que permite o usuário escolher o valor máximo do eixo Y apresentado no gráfico.
-
-- `Gráfico Final`: Visualização do gráfico com os parâmetros mencionados anteriormente para download em formato `PNG`,`PDF` ou `TIFF`.
-
-- `Selecionar Gráfico para Exibição`: Mostra qual gráfico aparecerá no `Gráfico Final`.
-
-- `Remover Gráfico Selecionado`: Permite remoção do gráfico apresentado no `Selecionar Gráfico para Exibição`.
-
-- `Filtrar por tipo de Teste`: Permite seleção de qual teste será usado na montagem do gráfico.
-
-- `Nome do Gráfico`: Define o nome que aparecerá no `Gráfico Final` após o usuário selecionar `Adicionar Gráfico`.
-
-- `Selecionar Grupos para Gráfico`: Onde o usuário define quais grupos serão apresentados no gráfico.
-
-- `Arraste os grupos para definir a ordem no gráfico`: Permite que o usuário defina a ordem na qual os dados serão apresentados no gráfico.
-
-- `Método de Análise Estatística`: Permite escolher entre uma análise de `ANOVA de Duas Vias`, `ANOVA de Uma Via` e `Kruskal-Wallis`
-
-- `Estilo de Significância`: Demonstração visual da significância entre `letras de Tukey` e `Asteriscos`
+- `Group`: Defines the name of the selected group on the plate, which is added to the plate after selecting `Add Group`.
 
 > [!NOTE]
-> O `Diagnóstico de Normalidade` é uma função opcional que mostra se os grupos definidos em qualquer dia específico estão dentro da normalidade.
+> The "Groups" and "Days" are also listed in each selected well and can be found just below the table for easy identification.
 
-- `Largura x Altura`: Permite definir um tamanho específico, em pixels, do gráfico que será baixado, seus valores padrões são `1000` x `500`.
+- `Set Blank`: Sets the selected wells as Blank.
+
+- `Remove Selected Group`: Removes the selected group from the formula that performs the graph assembly.
+
+- `Save Project`: Save assignments made up to that point, allowing you to resume work with `Load Saved Project`.
+
+- `Dynamic Graph`: A graph that updates in real-time the selection of `Filter by Test Type`, `Select Groups for Graph`, and `Drag the groups to define the order in the graph` with the `Y-axis Scale` option on the side, allowing the user to choose the maximum value of the Y-axis displayed in the graph.
+
+- `Final Graph`: View the graph with the parameters mentioned above for download in PNG, PDF, or TIFF format.
+
+- `Select Graph for Display`: Shows which graph will appear in the `Final Graph`.
+
+- `Remove Selected Graph`: Allows removal of the graph displayed in `Select Graph for Display`.
+
+- `Filter by Test Type`: Allows selection of which test will be used in the graph assembly.
+
+- `Graph Name`: Defines the name that will appear on the `Final Graph` after the user selects `Add Graph`.
+
+- `Select Groups for Graph`: Where the user defines which groups will be presented in the graph.
+
+- `Drag the groups to define the order in the graph`: Allows the user to define the order in which the data will be presented in the graph.
+
+- `Method of Statistical Analysis`: Allows the user to choose between a `Two-Way ANOVA`, `One-Way ANOVA`, and `Kruskal-Wallis` analysis
+
+- `Style of Significance`: Visual demonstration of significance between "Letters" or "Asterisks"
+
+> [!NOTE]
+> The `Normality Diagnosis` is an optional function that shows whether the groups defined on any specific day are within normality, which are downloaded into a folder named `normality_diagnosis`.
+
+- `Width x Height`: Allows you to define a specific size, in pixels, of the graph that will be downloaded. Default values are `1000` x `500`.
