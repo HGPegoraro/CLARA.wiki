@@ -1,20 +1,20 @@
-- `Importar Excel`: Selecione as placas para serem analizadas, após isso os dados serão espelhados em uma placa contendo a identificação dos poços e suas concentrações.
+- `Import Excel`: Select the plates to be analyzed, after which the data will be mirrored on a plate containing the identification of the wells and their concentrations.
 
-- `Placa de 96 poços`: Interface que permite usuario fazer seleção de poços.
+- `96-well plate`: Interface that allows the user to select wells.
 
-- `Selecionar Placa`: Seleção entre as placas importadas pelo usuário.
+- Select Board: Select between the boards imported by the user.
 
-- `Definição da Curva Padrão`: Menu drop-down que permite que o usuário selecione quais poços serão considerados parte da curva. Possui as funções de Definir o valor de um Ponto na Curva, `Atribuir Poços`, `Apagar Poços`, `Adicionar Ponto`, `Restaurar Ignorados`.
+- `Definition of Standard Curve`: A drop-down menu that allows the user to select which wells will be considered part of the curve. It has the functions of Defining the value of a Point on the Curve, `Assign Wells`, `Delete Wells`, `Add Point`, `Restore Ignored`.
 
 >[!NOTE]
-> O usuário pode selecionar pontos na placa para que eles sejam ignorados na `Curva`.
+> The user can select points on the plate to be ignored in the `Curve`.
 
-- `Nome da Amostra`: Onde o usuario define o nome da Amostra selecionada na placa, que é adicionado a placa após selecionar `Atribuir Amostra aos Selecionados`.
+- `Sample Name`: Where the user defines the name of the selected Sample on the plate, which is added to the plate after selecting `Assign Sample to Selected`.
 
-- `Remover Atribuição`: Remoção de poços Amostras atribuídas a um poço.
+- `Remove Assignment`: Removes samples assigned to a well.
 
-- `Salvar Projeto`: Salvar atribuições efetuadas até aquele momento, permitindo resumir o trabalho com `Carregar Projeto Salvo`.
+- `Save Project`: Save assignments made up to that point, allowing you to resume work with `Load Saved Project`.
 
-- `Curva Padrão BCA`: Curva padrão desenhada a partir dos dados definidos na placa, com um sumário da `Regressão Linear`.
+- `BCA Standard Curve`: Standard curve drawn from the data defined on the plate, with a summary of the `Linear Regression`.
 
-- `Valores Interpolados (Por Amostra)`: Tabela com dados brutos das amostras e com o resultado da concentração definida na coluna `Conc. Interpolada (µg/mL)`
+- `Interpolated Values (Per Sample)`: Table with raw sample data and the concentration result defined in the `Interpolated Conc. (µg/mL)` column
